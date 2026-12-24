@@ -1,4 +1,4 @@
-# Hi 👋, I'm amanak-cyber
+# Hi 👋, I'm Aman Kumar
 
 Web developer, building full-stack projects.
 
@@ -15,4 +15,4 @@ Web developer, building full-stack projects.
 
 ## 🚀 Projects
 
-- [WanderLust](https://github.com/amanak-cyber/wanderlust): listing and review web app (Node, Express, MongoDB, EJS, Cloudinary)
+- [WanderLust](https://github.com/amanak-cyber/wanderlust): listing and review web app (Node, Express, MongoDB, EJS, Cloudinary) *in progress*
