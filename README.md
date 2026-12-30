@@ -17,4 +17,4 @@ Web developer, building full-stack projects.
 
 ## 🚀 Projects
 
-- [WanderLust](https://github.com/amanak-cyber/wanderlust): listing and review web app (Node, Express, MongoDB, EJS, Cloudinary) *in progress*
+- [WanderLust](https://github.com/amanak-cyber/wanderlust): listing and review web app (Node, Express, MongoDB, EJS, Cloudinary) 
